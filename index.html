@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg">
+  <div class="spotlight" id="spotlight"></div>
+  <div class="blob blob--1"></div>
+  <div class="blob blob--2"></div>
+</div>
+
+<main class="wrap">
+  <section class="card" id="card">
+    <header class="head">
+      <h1 class="title">Đăng nhập</h1>
+    </header>
+
+    <form id="loginForm" class="form" novalidate>
+      <div class="field">
+        <label for="username">User</label>
+        <input id="username" autocomplete="username" placeholder="vd: vitrieu">
+        <div class="err" id="uErr"></div>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="pw">
+          <input id="password" type="password" autocomplete="current-password" placeholder="••••••••">
+          <button type="button" class="eye" id="toggle" aria-label="Hiện/ẩn mật khẩu">👁</button>
+        </div>
+
+        <div class="meter">
+          <div class="meter__bar" id="bar"></div>
+        </div>
+        <div class="hint" id="hint">
+          Mẹo: thêm chữ hoa, số và ký tự đặc biệt.
+        </div>
+
+        <div class="err" id="pErr"></div>
+      </div>
+
+      <!-- ✅ THÊM: Ghi nhớ + Quên mật khẩu -->
+      <div class="row">
+        <label class="check">
+          <input type="checkbox" id="remember">
+          <span>Ghi nhớ</span>
+        </label>
+
+        <a class="link" href="#" id="forgot">Quên mật khẩu?</a>
+      </div>
+
+      <button class="btn" id="loginBtn" type="submit">
+        <span>Đăng nhập</span>
+      </button>
+
+      <!-- ✅ THÊM: Chưa có tài khoản? Tạo mới -->
+      <p class="signup">
+        Chưa có tài khoản?
+        <a class="link link--strong" href="#" id="signup">Tạo mới</a>
+      </p>
+    </form>
+  </section>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
